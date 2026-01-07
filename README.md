@@ -11,3 +11,15 @@ LSTM-based deep learning models are explored as future enhancements.
 - Pandas, NumPy
 - Statsmodels (ARIMA)
 - Tableau (Data Visualization)
+
+- 
+## Key Features
+- Bitcoin price trend analysis
+- ARIMA-based forecasting
+- Cleaned and processed time series data
+- Interactive Tableau dashboard
+
+## Future Scope
+- LSTM-based deep learning forecasting
+- Real-time crypto price integration
+- Model performance comparison
